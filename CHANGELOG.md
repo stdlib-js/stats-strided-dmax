@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-03)
+## Unreleased (2026-12-23)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`15f2347`](https://github.com/stdlib-js/stdlib/commit/15f23473751e025b77a8284df5f2ec4134e6f575) - respect offset for single-element inputs across `stats/strided/*` [(#17842)](https://github.com/stdlib-js/stdlib/pull/17842)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`15f2347`](https://github.com/stdlib-js/stdlib/commit/15f23473751e025b77a8284df5f2ec4134e6f575) - **fix:** respect offset for single-element inputs across `stats/strided/*` [(#17842)](https://github.com/stdlib-js/stdlib/pull/17842) _(by Philipp Burckhardt)_
 -   [`efc1d41`](https://github.com/stdlib-js/stdlib/commit/efc1d419f19a350759d24bd6268a1a927db3b981) - **refactor:** use `constants/float64/nan` in `stats/strided/dmax` [(#16867)](https://github.com/stdlib-js/stdlib/pull/16867) _(by Uday Gund)_
 -   [`d440e3b`](https://github.com/stdlib-js/stdlib/commit/d440e3bb77dd653b34b10cd561453096b3efa2e2) - **bench:** refactor to use dynamic memory allocation in `stats/strided/dmax` [(#11673)](https://github.com/stdlib-js/stdlib/pull/11673) _(by Uday Kakade)_
 -   [`d6c72a0`](https://github.com/stdlib-js/stdlib/commit/d6c72a042cca76e97759951cdbf89375b784e16a) - **bench:** refactor to use string interpolation in `stats/strided` [(#11359)](https://github.com/stdlib-js/stdlib/pull/11359) _(by Karan Anand)_
@@ -26,9 +37,10 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Karan Anand
+-   Philipp Burckhardt
 -   Uday Gund
 -   Uday Kakade
 
